@@ -63,7 +63,7 @@ const SITE_CONFIG = {
         type: "video",
         featured: true,
         // Replace with your local café vibes / football match night video file path
-        src:"vid/dowe.mp4",
+        src:"opil.mov",
         poster: "img/caf.jpeg",
         badge: { en: "Café Vibes & Match Nights", ar: "أجواء الكافيه والمباريات" },
         title: { en: "The best nights, with the excitement of match day.", ar: "اجود سهرات مع أجواء المباريات" },
