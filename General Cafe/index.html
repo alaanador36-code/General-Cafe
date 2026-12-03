@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">General Club | كافيه جنيرال</title>
+  <meta id="meta-description" name="description" content="General Café in Wadi Hof, Helwan Gardens. A warm luxury dark-themed café offering specialty coffee, fresh juices, shisha, Kids Area (Let's Huv Fun), and private event hosting.">
+  <meta name="theme-color" content="#191817">
+  
+  <!-- Google Fonts: Playfair Display, Inter (EN) & Cairo, Tajawal (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+  <!-- =========================================================================
+       INTRO / WELCOME SCREEN (~2.5s auto-dismiss + instant skip)
+  ========================================================================== -->
+  <div id="welcome-screen" class="welcome-screen" role="dialog" aria-modal="true" aria-label="Welcome to General Café">
+    <div class="welcome-bg" id="welcome-bg-media"></div>
+    <div class="welcome-overlay"></div>
+    <div class="welcome-content">
+      <div class="welcome-emblem" aria-hidden="true">
+        <span class="emblem-ring"></span>
+        <span class="emblem-letter"><img src="img/gg.png" alt="General Café Emblem"></span>
+      </div>
+      <p class="welcome-subtitle" data-i18n="welcomeSub">Welcome to</p>
+      <h1 class="welcome-title" data-i18n="brandName">General Café</h1>
+      <p class="welcome-location" data-i18n="locationShort">Wadi Hof – Helwan Gardens</p>
+      
+      <div class="welcome-progress-wrap" aria-hidden="true">
+        <div id="welcome-progress-bar" class="welcome-progress-bar"></div>
+      </div>
+      
+      <button type="button" id="welcome-skip-btn" class="btn-skip" data-i18n="skipBtn">Skip</button>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       NAVIGATION BAR
+  ========================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="General Café Home">
+        <img src="img/gg.png" alt="General Café Logo" class="brand-logo-img">
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">General Club</span>
+          <span class="brand-sub" data-i18n="locationTag">Wadi Hof</span>
+        </span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" data-section="about" data-i18n="navAbout">About Us</a></li>
+          <li><a href="#menu" class="nav-link" data-section="menu" data-i18n="navMenu">Menu</a></li>
+          <li><a href="#kids-area" class="nav-link" data-section="kids-area" data-i18n="navKids">Kids Area</a></li>
+          <li><a href="#events" class="nav-link" data-section="events" data-i18n="navEvents">Events</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="navContact">Contact</a></li>
+          <li><a href="#" class="nav-link" id="nav-dev-credit">Website Builder</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch Language">
+          <span class="lang-icon" aria-hidden="true">🌐</span>
+          <span id="lang-toggle-label">العربية</span>
+        </button>
+
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle Menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- =========================================================================
+         HERO SECTION
+    ========================================================================== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-media-wrap">
+        <img id="hero-bg-img" src="" alt="General Café Interior Atmosphere" class="hero-bg-img">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal-on-scroll">
+          <div class="hero-location-badge">
+            <svg class="icon-pin" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span data-i18n="locationShort">Wadi Hof – Helwan Gardens</span>
+          </div>
+
+          <h2 class="hero-headline" data-i18n="heroHeadline">A warm place. A better moment.</h2>
+          <p class="hero-description" data-i18n="heroDescription">
+            Experience refined comfort, freshly roasted coffee, and open-air serenity in the heart of Wadi Hof. Crafted for relaxed evenings, family gatherings, and unforgettable celebrations.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary" data-i18n="heroBtnMenu">Explore Menu</a>
+            <a href="#kids-area" class="btn btn-outline" data-i18n="heroBtnKids">Let's Have Fun</a>          
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ABOUT GENERAL CAFÉ & MEDIA SHOWCASE
+    ========================================================================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-narrative reveal-on-scroll">
+            <span class="section-eyebrow" data-i18n="aboutEyebrow">Our Story & Atmosphere</span>
+            <h2 class="section-title" data-i18n="aboutTitle">A Sanctuary of Warmth in Wadi Hof</h2>
+            <p class="about-lead" data-i18n="aboutLead">
+              Nestled in the quiet, fresh air of Wadi Hof, Helwan Gardens, General Club blends modern Club culture with genuine Egyptian hospitality.
+            </p>
+            <p class="about-body" data-i18n="aboutBody">
+              Whether you are stopping by for a morning espresso, gathering with friends to watch big football matches, bringing your children to our dedicated play space, or hosting a private celebration, every corner is designed for comfort, cleanliness, and calm.
+            </p>
+
+            <ul class="about-highlights">
+              <li class="highlight-item">
+                <span class="highlight-dot"></span>
+                <span data-i18n="aboutFeat1">Specialty Coffee, Fresh Juices & Shisha</span>
+              </li>
+              <li class="highlight-item">
+                <span class="highlight-dot"></span>
+                <span data-i18n="aboutFeat2">Dedicated & Safe Kids Area (Let's Huv Fun)</span>
+              </li>
+              <li class="highlight-item">
+                <span class="highlight-dot"></span>
+                <span data-i18n="aboutFeat3">Private Space for Engagements & Birthdays</span>
+              </li>
+              <li class="highlight-item">
+                <span class="highlight-dot"></span>
+                <span data-i18n="aboutFeat4">Clean, Quiet & Family-Friendly Environment</span>
+              </li>
+            </ul>
+
+            <div class="about-action">
+              <a href="#menu" class="btn btn-primary" data-i18n="aboutBtnMenu">Discover Our Menu</a>
+            </div>
+          </div>
+
+          <!-- Three Medium-Sized Media Cards (Asymmetric Editorial Layout) -->
+          <div id="about-media-cards" class="about-media-grid reveal-on-scroll">
+            <!-- Rendered dynamically via script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         MENU — COMPLETE INTERACTIVE SYSTEM
+    ========================================================================== -->
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-eyebrow" data-i18n="menuEyebrow">Crafted Beverages & More</span>
+          <h2 class="section-title" data-i18n="menuTitle">The General Menu</h2>
+          <p class="section-subtitle" data-i18n="menuSubtitle">
+            From rich hot espresso and creamy milkshakes to fresh seasonal juices and traditional shisha.
+          </p>
+        </div>
+
+        <!-- "Made at General Café" — 4 Compact Featured Drink Cards -->
+        <div class="featured-drinks-wrapper reveal-on-scroll">
+          <div class="featured-drinks-header">
+            <span class="featured-line"></span>
+            <h3 class="featured-drinks-title" data-i18n="madeAtGeneralTitle">Made at General Club</h3>
+            <span class="featured-line"></span>
+          </div>
+          <div id="featured-drinks-grid" class="featured-drinks-grid">
+            <!-- 4 compact drink image cards rendered via script.js -->
+          </div>
+        </div>
+
+        <!-- Menu Search & Category Filter Controls -->
+        <div class="menu-controls reveal-on-scroll">
+          <div class="menu-search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="menu-search-input" class="menu-search-input" placeholder="Search drinks, flavors, or categories..." aria-label="Search menu">
+            <button type="button" id="menu-search-clear" class="menu-search-clear hidden" aria-label="Clear search">✕</button>
+          </div>
+
+          <div id="menu-category-tabs" class="menu-category-tabs" role="tablist" aria-label="Menu Categories">
+            <!-- Category buttons rendered via script.js -->
+          </div>
+        </div>
+
+        <!-- Dynamic Menu Grid Container -->
+        <div id="menu-results-container" class="menu-results-container">
+          <!-- Menu sections and items rendered via script.js -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="menu-empty-state" class="menu-empty-state hidden" role="status">
+          <p class="empty-state-title" data-i18n="menuNoResults">No matching drinks found.</p>
+          <p class="empty-state-sub" data-i18n="menuNoResultsSub">Try searching with a different keyword or browse all categories.</p>
+          <button type="button" id="menu-reset-btn" class="btn btn-outline" data-i18n="menuResetBtn">Clear Search & Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         KIDS AREA — "LET'S HUV FUN" SUB-BRAND EXPERIENCE
+    ========================================================================== -->
+    <section id="kids-area" class="section kids-section">
+      <div class="container">
+        <div class="kids-banner reveal-on-scroll">
+          <div class="kids-identity">
+            <div class="kids-logo-circle" id="kids-logo-container">
+              <!-- Replaceable logo image or stylized emblem -->
+              <img id="kids-logo-img" src="img/lets.jpg" alt="Let's Huv Fun Logo" class="kids-logo-img">
+              <div class="kids-logo-fallback" aria-hidden="true">
+                <span class="kids-badge-top">GENERAL CLUB</span>
+                <span class="kids-badge-main">Let's Huv Fun</span>
+              </div>
+            </div>
+
+            <div class="kids-intro-text">
+              <span class="kids-pill" data-i18n="kidsEyebrow">Dedicated Family & Kids Zone</span>
+              <h2 class="kids-title">Let's Huv Fun</h2>
+              <p class="kids-description" data-i18n="kidsDescription">
+                A clean, safe, and joyful play destination right inside General Club. Designed so children can play happily while parents unwind in complete peace of mind.
+              </p>
+              <div class="kids-badges-row">
+                <span class="kids-tag" data-i18n="kidsTag1">Clean & Safe</span>
+                <span class="kids-tag" data-i18n="kidsTag2">Family-Friendly</span>
+                <span class="kids-tag" data-i18n="kidsTag3">Kid-Friendly</span>
+                <span class="kids-tag" data-i18n="kidsTag4">Comfortable Seating</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kids Area Video & Photo Gallery -->
+          <div class="kids-media-showcase">
+            <div class="kids-video-card">
+              <div class="video-wrapper">
+                <video id="kids-area-video" class="kids-video" controls muted loop playsinline poster="">
+                  <!-- Video source populated via script.js -->
+                </video>
+                <div id="kids-video-fallback" class="media-fallback-overlay hidden">
+                  <span data-i18n="kidsVideoCaption">Let's Huv Fun — Play Area Atmosphere</span>
+                </div>
+              </div>
+              <div class="kids-video-caption">
+                <span class="caption-dot"></span>
+                <span data-i18n="kidsVideoCaption">Inside Let's Huv Fun — Safe & Lively Play Space</span>
+              </div>
+            </div>
+
+            <div id="kids-photos-grid" class="kids-photos-grid">
+              <!-- Play area, mini shop, popcorn & cotton candy photos rendered via script.js -->
+            </div>
+          </div>
+
+          <!-- Mini Shop & Kids Area Contacts -->
+          <div class="kids-bottom-grid">
+            <div class="kids-minishop-card">
+              <div class="minishop-header">
+                <h3 class="minishop-title" data-i18n="miniShopTitle">Kids Mini Shop</h3>
+                <p class="minishop-sub" data-i18n="miniShopSub">Fun treats and games available inside the kids zone</p>
+              </div>
+              <div id="kids-minishop-list" class="minishop-items">
+                <!-- Popcorn, Cotton Candy, Toys rendered via script.js -->
+              </div>
+            </div>
+
+            <div class="kids-contact-card">
+              <h3 class="kids-contact-title" data-i18n="kidsConnectTitle">Connect with Let's Huv Fun</h3>
+              <p class="kids-contact-sub" data-i18n="kidsConnectSub">Follow updates, inquire about playtime, or reach us directly.</p>
+              
+              <div id="kids-social-links" class="kids-links-grid">
+                <!-- Facebook, Instagram, WhatsApp Group, Direct WhatsApp & Call rendered via script.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         EVENTS & CELEBRATIONS
+    ========================================================================== -->
+    <section id="events" class="section events-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="header-split">
+            <div>
+              <span class="section-eyebrow" data-i18n="eventsEyebrow">Private Hosting & Gatherings</span>
+              <h2 class="section-title" data-i18n="eventsTitle">Events & Celebrations</h2>
+            </div>
+            <p class="section-subtitle-side" data-i18n="eventsSubtitle">
+              General Club hosts tailored gatherings upon request — including birthday parties, engagement setups, family celebrations, and special occasions in a warm, refined setting.
+            </p>
+          </div>
+        </div>
+
+        <!-- Exactly 4 Medium-Sized Event Cards -->
+        <div id="events-grid" class="events-grid reveal-on-scroll">
+          <!-- Rendered dynamically via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CONTACT & WHATSAPP BOOKING
+    ========================================================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-layout">
+          
+          <!-- Left / Info Column -->
+          <div class="contact-info-panel reveal-on-scroll">
+            <span class="section-eyebrow" data-i18n="contactEyebrow">Visit or Reserve</span>
+            <h2 class="section-title" data-i18n="contactTitle">Find Us & Book Your Event</h2>
+            <p class="contact-lead" data-i18n="contactLead">
+              We welcome daily guests in Wadi Hof, Helwan Gardens. Planning a birthday, engagement, or group gathering? Send your booking details directly via WhatsApp.
+            </p>
+
+            <div id="contact-details-list" class="contact-details-list">
+              <!-- Address, Alternative Address, Google Maps, Phone/WhatsApp, Socials rendered via script.js -->
+            </div>
+          </div>
+
+          <!-- Right / WhatsApp Booking Panel -->
+          <div id="booking-panel" class="booking-panel reveal-on-scroll">
+            <div class="booking-panel-header">
+              <span class="booking-badge" data-i18n="bookingBadge">WhatsApp Reservation</span>
+              <h3 class="booking-title" data-i18n="bookingTitle">Event & Gathering Booking</h3>
+              <p class="booking-instructions" data-i18n="bookingInstructions">
+                Click the button below to open WhatsApp with our official booking template. Simply fill in the blank fields inside your WhatsApp message and send it to our team.
+              </p>
+            </div>
+
+            <div class="booking-template-preview" aria-label="Booking Message Template Preview">
+              <div class="template-header">
+                <span class="template-dot"></span>
+                <span data-i18n="bookingPreviewLabel">Message Template Preview</span>
+              </div>
+              <pre id="booking-template-text" class="template-code"></pre>
+            </div>
+
+            <div class="booking-cta-wrap">
+              <a id="whatsapp-booking-btn" href="https://wa.me/201150163445" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                <span data-i18n="bookingCtaBtn">Book via WhatsApp</span>
+              </a>
+              <p class="booking-note" data-i18n="bookingNote">
+                Bookings are confirmed directly with club management via WhatsApp.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+  ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo" aria-label="General Café Home">
+        <img src="img/gg.png" alt="General Café Logo" class="footer-logo-img">
+       <span class="brand-text">
+       <span class="brand-name" data-i18n="brandName">General Club</span>
+       <span class="brand-sub" data-i18n="locationTag">Wadi Hof</span>
+      </span>
+   </a>
+          <p class="footer-desc" data-i18n="footerDesc">
+            Warm luxury, fresh air, specialty beverages, family comfort, and memorable celebrations in Wadi Hof, Helwan Gardens.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-heading" data-i18n="footerQuickLinks">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about" data-i18n="navAbout">About Us</a></li>
+            <li><a href="#menu" data-i18n="navMenu">Menu</a></li>
+            <li><a href="#kids-area" data-i18n="navKids">Kids Area</a></li>
+            <li><a href="#events" data-i18n="navEvents">Events</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h4 class="footer-heading" data-i18n="footerContact">Contact & Location</h4>
+          <ul class="footer-contact-list" id="footer-contact-list">
+            <!-- Populated via script.js -->
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright" data-i18n="copyrightText">© 2026 General Club. All rights reserved.</p>
+        
+        <button type="button" id="dev-credit-btn" class="dev-credit-btn" aria-haspopup="dialog" aria-controls="dev-modal">
+          Website by Nader Alaa Eldain
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       DEVELOPER PROFILE POPUP MODAL
+  ========================================================================== -->
+  <div id="dev-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="dev-modal-name">
+    <div class="dev-modal-card" role="document">
+      <button type="button" id="dev-modal-close" class="dev-modal-close" aria-label="Close Developer Profile">✕</button>
+      
+      <div class="dev-avatar-wrap">
+        <img id="dev-profile-img" src="" alt="Nader Alaa Eldain" class="dev-avatar-img">
+        <div class="dev-avatar-fallback" aria-hidden="true">NA</div>
+      </div>
+
+      <span class="dev-role-label" data-i18n="devRoleLabel">Web Designer & Developer</span>
+      <h3 id="dev-modal-name" class="dev-name">Nader Alaa Eldain</h3>
+
+      <a id="dev-instagram-link" href="https://www.instagram.com/nader_elbahnsawy/" target="_blank" rel="noopener noreferrer" class="btn btn-outline dev-ig-btn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span data-i18n="devFollowBtn">Follow on Instagram</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Lightbox لعرض الصور بحجم كبير عند الضغط عليها -->
+  <div id="image-lightbox" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-close" class="dev-modal-close" aria-label="إغلاق">✕</button>
+      <img id="lightbox-img" src="" alt="" class="lightbox-full-img">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
