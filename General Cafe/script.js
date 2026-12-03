@@ -129,7 +129,7 @@ const SITE_CONFIG = {
       // Replace with actual Let's Huv Fun logo path if available; falls back cleanly to emblem
       logoSrc: "img/lets.jpg",
       // Replace with actual Kids Area video path
-      videoSrc: "vid/rabb.mp4",
+      videoSrc: "img/rabb.mp4",
       videoPoster: "img/yuyuyu.jpeg",
       photos: [
         {
